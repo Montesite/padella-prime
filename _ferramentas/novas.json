@@ -1,0 +1,394 @@
+[
+[
+"lasanha-brocolis",
+"Marmita de massa gratinada ao molho com brócolis e arroz",
+[
+562,
+1000
+]
+],
+[
+"carne-desfiada-pure",
+"Marmita de carne desfiada com pimentões, purê e arroz",
+[
+562,
+1000
+]
+],
+[
+"bife-molho",
+"Marmita de bife ao molho com batata e arroz",
+[
+750,
+1000
+]
+],
+[
+"panqueca-brocolis",
+"Marmita de panqueca gratinada com brócolis e arroz",
+[
+562,
+1000
+]
+],
+[
+"frango-legumes-pure",
+"Marmita de frango em cubos com legumes e purê",
+[
+562,
+1000
+]
+],
+[
+"omelete-cenoura",
+"Marmita de omelete com salada de cenoura e arroz",
+[
+750,
+1000
+]
+],
+[
+"omelete-couve",
+"Marmita de omelete com queijo, tomate e couve",
+[
+562,
+1000
+]
+],
+[
+"parmegiana-batata",
+"Marmita de parmegiana com batata rústica e arroz",
+[
+562,
+1000
+]
+],
+[
+"carne-desfiada-legumes",
+"Marmita de carne desfiada com legumes e purê de abóbora",
+[
+562,
+1000
+]
+],
+[
+"gratinado-carne",
+"Marmita gratinada com carne e queijo",
+[
+1000,
+563
+]
+],
+[
+"panqueca-batata",
+"Marmita de panqueca ao sugo com batata e arroz",
+[
+562,
+1000
+]
+],
+[
+"hamburguer-frango",
+"Marmita de hambúrguer de frango com legumes e purê",
+[
+562,
+1000
+]
+],
+[
+"carne-moida-vagem",
+"Marmita de carne moída com vagem, cenoura e purê",
+[
+562,
+1000
+]
+],
+[
+"peixe-ovo",
+"Marmita de peixe com pimentões, ovo cozido e arroz",
+[
+562,
+1000
+]
+],
+[
+"feijoada-marmitas",
+"Marmitas de feijoada com couve, farofa e mandioca",
+[
+562,
+1000
+]
+],
+[
+"linguica-ovo",
+"Marmitas com linguiça, ovo, couve, farofa e mandioca",
+[
+562,
+1000
+]
+],
+[
+"parmegiana-pure",
+"Marmitas de parmegiana com purê e arroz",
+[
+562,
+1000
+]
+],
+[
+"feijoada-prato",
+"Feijoada completa com couve, farofa, torresmo e mandioca",
+[
+750,
+1000
+]
+],
+[
+"carne-panela-farofa",
+"Marmitas de carne de panela com batata, cenoura e farofa",
+[
+562,
+1000
+]
+],
+[
+"caldo-verde",
+"Caldo verde da Padella Prime com a etiqueta da marca",
+[
+750,
+1000
+]
+],
+[
+"travessa-evento",
+"Travessa grande de pernil com batatas e ovos decorados",
+[
+1000,
+634
+]
+],
+[
+"panqueca-vagem",
+"Marmitas de panqueca com vagem, tomate e arroz integral",
+[
+726,
+1000
+]
+],
+[
+"frango-acebolado",
+"Marmitas de frango acebolado com tomate e abobrinha",
+[
+594,
+1000
+]
+],
+[
+"lombo-escarola",
+"Marmitas de lombo com escarola refogada e arroz",
+[
+685,
+1000
+]
+],
+[
+"sobrecoxa-couve",
+"Marmita de frango assado com couve, vagem e tomate",
+[
+663,
+1000
+]
+],
+[
+"proteina-feijao-branco",
+"Marmitas com carne moída, arroz com brócolis e feijão branco",
+[
+596,
+1000
+]
+],
+[
+"frango-abobrinha",
+"Marmitas de frango grelhado com abobrinha e tomate",
+[
+635,
+1000
+]
+],
+[
+"empanado-penne",
+"Frango empanado com penne ao molho branco",
+[
+876,
+1000
+]
+],
+[
+"frango-agridoce",
+"Marmita de frango ao molho agridoce com batata e arroz",
+[
+814,
+1000
+]
+],
+[
+"carne-moida-abobrinha",
+"Marmitas de carne moída com abobrinha e tomate",
+[
+562,
+1000
+]
+],
+[
+"carne-pure-legumes",
+"Marmitas de carne com legumes e purê de mandioquinha",
+[
+750,
+1000
+]
+],
+[
+"quinoa-frango",
+"Marmitas de quinoa com frango temperado",
+[
+750,
+1000
+]
+],
+[
+"bandeja-variada-2",
+"Bandeja com marmitas variadas da Padella Prime",
+[
+750,
+1000
+]
+],
+[
+"cozinha-producao",
+"Marmitas sendo montadas na cozinha da Padella Prime, com a equipe ao fundo",
+[
+750,
+1000
+]
+],
+[
+"equipe-cozinha",
+"Duas cozinheiras da Padella Prime na cozinha, com bolo e sanduíche de metro",
+[
+750,
+1000
+]
+],
+[
+"doces-brigadeiros",
+"Brigadeiros e beijinhos decorados",
+[
+750,
+1000
+]
+],
+[
+"doces-brigadeiros-2",
+"Brigadeiros com confeitos de chocolate",
+[
+750,
+1000
+]
+],
+[
+"doces-caixinhas",
+"Caixinhas com quatro doces sortidos",
+[
+750,
+1000
+]
+],
+[
+"doces-caixinhas-2",
+"Caixinhas com brigadeiros coloridos",
+[
+750,
+1000
+]
+],
+[
+"doces-presente",
+"Caixas de presente com doces e laço",
+[
+1000,
+563
+]
+],
+[
+"doces-doze",
+"Caixa com doze doces sortidos",
+[
+562,
+1000
+]
+],
+[
+"doces-bandeja",
+"Bandeja de doces sortidos",
+[
+562,
+1000
+]
+],
+[
+"bolo-pote",
+"Bolos de pote com camadas e raspas de chocolate",
+[
+1000,
+563
+]
+],
+[
+"doces-bandeja-2",
+"Bandeja grande com doces variados",
+[
+562,
+1000
+]
+],
+[
+"bolo-pote-2",
+"Bolos de pote cobertos com raspas de chocolate",
+[
+562,
+1000
+]
+],
+[
+"bolo-pote-morango",
+"Bolo de pote com morango e raspas de chocolate",
+[
+562,
+1000
+]
+],
+[
+"doces-caixinhas-3",
+"Caixinhas de brigadeiros sortidos",
+[
+750,
+1000
+]
+],
+[
+"sobremesa-taca",
+"Sobremesas na taça com chocolate, morango e uva",
+[
+562,
+1000
+]
+],
+[
+"creme-abobora",
+"Creme de abóbora com carne seca da Padella Prime",
+[
+562,
+1000
+]
+]
+]
