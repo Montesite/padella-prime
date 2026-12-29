@@ -130,6 +130,7 @@ def head(title, desc, canon, extra=''):
 <link rel="preload" href="assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
 {extra}<link rel="stylesheet" href="assets/css/site.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
+<script async src="https://montesite.com.br/analytics.js" data-id="G-J7JV598ZLH"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
